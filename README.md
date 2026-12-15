@@ -2,7 +2,7 @@
 
 Upload a CSV or Excel file, ask a question in plain English, and get calculated results, interactive charts, business insights and a PDF report. Five specialised agents work together through LangGraph.
 
-**Live app:** [Coming soon — will be updated after deployment](#)
+**Live app:** [business-analyst-a-i.streamlit.app](https://business-analyst-a-i.streamlit.app/)
 
 ![AI Analyst tab answering a question with a chart](docs/screenshots/ai-analyst.png)
 
